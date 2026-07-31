@@ -13,4 +13,10 @@ This repo exists so you can safely practice:
 
 ## Getting started
 
-Clone the repo, create a branch, make a change, and open a PR against `main`.
+```bash
+git clone https://github.com/victor7537/first-pr-practice.git
+cd first-pr-practice
+git checkout -b my-first-change
+```
+
+Make a change, commit it, push the branch, and open a PR against `main`.
